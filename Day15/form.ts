@@ -10,7 +10,7 @@ const form_1 = document.querySelector("#signupForm") as HTMLFormElement;
 // const submit = document.querySelector("#submit") as HTMLButtonElement;
 // submit.disabled = true;
 
-const formData = new FormData(form as HTMLFormElement);
+const formData = new FormData(form_1 as HTMLFormElement);
 const username = formData.get("username");
 const email = formData.get("email");
 // const password = formData.get("password");
